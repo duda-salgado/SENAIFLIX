@@ -1,0 +1,6 @@
+Link Youtube: https://www.youtube.com/watch?v=NvSLfK-JSo4&utm_source=chatgpt.com
+
+Texto:
+Essa aula aborda arrays (vetores) em C — ou seja, como criar uma estrutura que guarda vários valores do mesmo tipo, acessíveis por índice. Você aprende a declarar o array, inicializá-lo, ler valores via teclado com scanf, e acessar elementos individuais. Também é mostrado como percorrer o array e a importância de não ultrapassar os limites (índices válidos).
+
+Exercício sugerido: escreva um programa que leia 5 números inteiros do usuário, armazene-os em um array e depois calcule e imprima a média desses números.

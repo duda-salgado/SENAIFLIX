@@ -1,0 +1,6 @@
+Link Youtube: https://www.youtube.com/watch?v=thy03zGnzbY&utm_source=chatgpt.com
+
+Texto:
+Nesta aula você aprende a lógica condicional em JavaScript: como usar if, else if e else para tomar decisões no código. A aula mostra a sintaxe correta, a importância de usar === (comparação estrita), e traz exemplos práticos com variáveis e fluxos de decisão. Isso permite escrever programas que se comportem diferente dependendo de condições específicas.
+
+Exercício sugerido: peça via prompt() (ou simule com uma variável) a idade do usuário e exiba uma mensagem diferente dependendo da faixa etária (por exemplo: menor de idade, adulto, idoso).

@@ -1,0 +1,6 @@
+Link Youtube: https://www.youtube.com/watch?v=ezfr9d7wd_k&utm_source=chatgpt.com
+
+Texto:
+Nesta vídeo-aula você aprende a criar e usar funções em Python: com def, como definir parâmetros, usar return para retornar valores, e como chamar a função. A aula também mostra que funções ajudam a organizar o código, dividir tarefas e evitar repetição. Além disso, aborda conceitos como escopo de variáveis local vs global, e boas práticas de modularização.
+
+Exercício sugerido: implemente uma função eh_primo(n) que recebe um número inteiro n e retorne True se n for primo ou False caso contrário. Depois, use essa função para imprimir todos os números primos entre 2 e 50.

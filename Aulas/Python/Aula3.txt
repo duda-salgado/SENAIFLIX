@@ -1,0 +1,14 @@
+Link Youtube: https://www.youtube.com/watch?v=pfmzkkymZwo&utm_source=chatgpt.com
+
+Texto:
+Nesta aula você aprende a usar condicionais em Python: if, elif e else. A lógica condicional permite ao programa testar condições (como comparações ou testes lógicos) — se a condição for verdadeira, executa um bloco; senão, outro. A aula ensina operadores de comparação (>, <, ==, !=), operadores lógicos (and, or, not) e as boas práticas de indentação, já que Python depende de identação para definir blocos.
+
+Exercício sugerido: escreva um programa que peça ao usuário sua idade e exiba uma categoria:
+
+“Criança” (idade < 12)
+
+“Adolescente” (12–17)
+
+“Adulto” (18–64)
+
+“Idoso” (≥ 65)

@@ -1,0 +1,6 @@
+Link Youtube: https://www.youtube.com/watch?v=HNf8AhMa4f0&utm_source=chatgpt.com
+
+Texto:
+Nesta aula você aprende sobre arrays em JavaScript — estruturas que armazenam vários valores ordenados. A aula mostra como criar arrays, adicionar elementos (push), remover (pop), acessar por índice, e percorrer arrays usando for ou forEach. Também aborda diferenças entre arrays e objetos, e como manipular dados de forma dinâmica.
+
+Exercício sugerido: crie um array com 5 números quaisquer e use forEach para imprimir no console cada número multiplicado por 2.

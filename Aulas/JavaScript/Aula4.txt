@@ -1,0 +1,11 @@
+Link Youtube: https://www.youtube.com/watch?v=LMFfdqaKoUU&utm_source=chatgpt.com
+
+Texto:
+Nesta aula você aprende a declarar e usar funções em JavaScript: funções tradicionais, expressões de função e arrow functions. A aula explica parâmetros, retorno de valores, e o conceito de modularização de código. Também mostra exemplos de chamadas de função e quando usar cada tipo de declaração.
+
+Exercício sugerido: crie uma arrow function:
+
+const soma = (a, b) => a + b;
+
+
+Use-a para somar 3 pares de números diferentes e imprima os resultados no console.

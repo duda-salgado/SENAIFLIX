@@ -1,0 +1,13 @@
+Link Youtube: https://www.youtube.com/watch?v=9djHztCK1d8&utm_source=chatgpt.com
+
+Texto: 
+Nesta aula você aprende o que são variáveis em C — ou seja, “caixinhas” para guardar dados — e os tipos de dados primitivos: inteiros (int), caracteres (char), ponto flutuante (float, double), entre outros. A aula mostra como declarar e inicializar variáveis, como atribuir valores e imprimir resultados usando printf, além de explicar que cada tipo ocupa um espaço diferente na memória. O objetivo é entender que, diferente de linguagens que inferem tipo automaticamente, em C você deve declarar explicitamente o tipo.
+
+Exercício sugerido: crie um programa em C que declare:
+
+uma variável int representando sua idade,
+
+uma char com a inicial do seu nome,
+
+uma float com sua altura.
+Em seguida, imprima uma frase como: “Tenho X anos, me chamo Y e minha altura é Z.”

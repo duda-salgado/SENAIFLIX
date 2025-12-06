@@ -1,0 +1,6 @@
+Link Youtube: https://www.youtube.com/watch?v=DMZTV4w5xL4&utm_source=chatgpt.com
+
+Texto:
+Nesta vídeo-aula você aprende a usar estruturas condicionais em C: if, else if e else. A lógica condicional permite que o programa tome decisões — ou seja, executar um bloco de código se uma condição for verdadeira, e outro se for falsa. A aula traz exemplos com comparações e mostra como organizar corretamente as chaves {} para definir o escopo de cada bloco.
+
+Exercício sugerido: crie um programa que leia a nota de um aluno. Se a nota for ≥ 7, imprima “Aprovado”; se for entre 5 (inclusive) e < 7, imprima “Recuperação”; caso contrário, imprima “Reprovado”.

@@ -1,0 +1,30 @@
+.language-page {
+  flex: 1;
+  padding: 40px 0;
+  background-color: #f5f5f5;
+}
+
+.language-title {
+  font-size: 42px;
+  margin-bottom: 16px;
+  color: #1f2937;
+}
+
+.language-description {
+  font-size: 18px;
+  color: #6b7280;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.aulas-grid {
+  display: grid;
+  gap: 32px;
+}
+
+@media (max-width: 768px) {
+  .language-title {
+    font-size: 32px;
+  }
+}
+

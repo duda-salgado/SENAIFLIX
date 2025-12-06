@@ -1,0 +1,8 @@
+Link Youtube: https://www.youtube.com/watch?v=H-RYLSUtUsI&utm_source=chatgpt.com
+
+Texto:
+Nesta aula você aprende como variáveis e tipos de dados funcionam em Python. Diferente de C, em Python a tipagem é dinâmica — você não precisa declarar o tipo antecipadamente: ao atribuir um valor, a variável automaticamente “ganha” o tipo. A aula apresenta tipos básicos como int (inteiros), float (decimais), str (texto), bool (booleano), e mostra como atribuir valores e imprimir com print. Também destaca como é simples e flexível trabalhar com dados em Python.
+
+Exercício sugerido: crie variáveis nome, idade e altura; em seguida, imprima uma frase formatada:
+
+Olá, sou {nome}, tenho {idade} anos e {altura}m de altura.

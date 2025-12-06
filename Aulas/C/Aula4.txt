@@ -1,0 +1,6 @@
+Link Youtube: https://www.youtube.com/watch?v=jd9PABbIvbA&utm_source=chatgpt.com
+
+Texto:
+Nesta aula você aprende o conceito de funções em C: blocos de código nomeados que podem receber parâmetros e retornar valores. A aula mostra como declarar a função (protótipo), definir o corpo da função, chamar a função a partir do main, e passar argumentos. Isso ajuda a organizar o código, evitar repetição e tornar o programa mais modular.
+
+Exercício sugerido: crie uma função int soma(int a, int b) que retorne a soma de dois inteiros. No main, leia dois números do teclado, chame a função e imprima o resultado.

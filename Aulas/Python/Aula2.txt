@@ -1,0 +1,6 @@
+Link Youtube:https://www.youtube.com/watch?v=N1hTsbW50eM&utm_source=chatgpt.com
+
+Texto:
+Essa aula apresenta listas em Python — que funcionam como arrays dinâmicos: você pode armazenar vários valores, alterar tamanho, adicionar e remover itens. Mostra como criar uma lista, adicionar itens com append, remover com pop, acessar elementos por índice, percorrer com for, e também explica a mutabilidade das listas. É um primeiro contato com estruturas de dados compostas em Python.
+
+Exercício sugerido: crie uma lista vazia, peça ao usuário que digite 5 nomes e armazene-os na lista. Depois, imprima todos os nomes em ordem inversa.

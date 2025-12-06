@@ -1,0 +1,8 @@
+Link Youtube: https://www.youtube.com/watch?v=bn6PUT1JGFA&utm_source=chatgpt.com
+
+Texto:
+Nesta aula você aprende o uso de variáveis e tipos de dados em JavaScript: como declarar com var, let e const, e os tipos básicos como Number (números), String (texto), Boolean (verdadeiro/falso), undefined e null. A aula mostra quando usar cada declaração e destaca diferenças entre elas (escopo, mutabilidade). Também explica como atribuir valores e exibir no console usando console.log, e dá um panorama inicial de tipagem da linguagem.
+
+Exercício sugerido: declare const nome = 'SeuNome' e let idade = 20. Em seguida, incremente idade (por exemplo +1) e mostre no console uma frase:
+
+console.log(`Meu nome é ${nome} e tenho ${idade} anos.`);
